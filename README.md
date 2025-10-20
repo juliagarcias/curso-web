@@ -6,8 +6,8 @@ O objetivo foi aplicar os conceitos aprendidos na trilha de **Web Básico**, cri
 > 💡 O site foi construído com base no **minicurso ministrado pelo Fábio**, replicando a estrutura e o estilo apresentados nas aulas.
 
 ## 🚀 Tecnologias Utilizadas
-- **HTML5** — estrutura e semântica da página  
-- **CSS3** — estilização e responsividade  
+- **HTML** — estrutura e semântica da página  
+- **CSS** — estilização e responsividade  
 
 ---
 
