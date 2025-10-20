@@ -125,7 +125,7 @@ header nav a {
   height: 400px;
   padding-inline: 1.5rem;
 
-  background-image: url("assets/img/Darthresp-IMG.png");
+  background-image: url("../img/Darthresp-IMG.png");
   background-repeat: no-repeat;
   background-position: rem;
   background-size: 300px;
